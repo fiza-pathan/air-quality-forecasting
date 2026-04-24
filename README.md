@@ -17,7 +17,7 @@
 
 ## The Problem
 
-Air pollution kills **7 million people annually** (WHO). A 24-hour PM2.5 forecast would let vulnerable populations, the elderly, asthmatic, children — take preventive action before dangerous conditions arrive.
+Air pollution kills **7 million people annually** (WHO). A 24-hour PM2.5 forecast would let vulnerable populations, the elderly, asthmatic, children, take preventive action before dangerous conditions arrive.
 
 This project builds and rigorously compares four forecasting approaches on real Beijing air quality data, then converts the best forecast into an actionable **health alert system** with AQI category predictions.
 

@@ -17,7 +17,7 @@
 
 Air pollution is the world's largest environmental health risk. PM2.5, fine particulate matter smaller than 2.5 micrometres, penetrates deep into lung tissue and is associated with respiratory disease, cardiovascular disease, and premature death. The WHO estimates 7 million deaths annually are attributable to air pollution.
 
-Most public air quality information is reactive — it tells you what the air quality is right now. A predictive system that forecasts tomorrow's conditions would allow vulnerable populations to take preventive action: stay indoors, avoid outdoor exercise, wear protective masks, reschedule outdoor events.
+Most public air quality information is reactive, it tells you what the air quality is right now. A predictive system that forecasts tomorrow's conditions would allow vulnerable populations to take preventive action: stay indoors, avoid outdoor exercise, wear protective masks, reschedule outdoor events.
 
 This project builds that predictive system using real hourly PM2.5 data from 12 monitoring stations across Beijing (2013–2017), a city that has faced severe air quality challenges and has made measurable improvements in recent years.
 

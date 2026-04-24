@@ -17,7 +17,7 @@
 
 ## The Problem
 
-Air pollution kills **7 million people annually** (WHO). A 24-hour PM2.5 forecast would let vulnerable populations — the elderly, asthmatic, children — take preventive action before dangerous conditions arrive.
+Air pollution kills **7 million people annually** (WHO). A 24-hour PM2.5 forecast would let vulnerable populations, the elderly, asthmatic, children — take preventive action before dangerous conditions arrive.
 
 This project builds and rigorously compares four forecasting approaches on real Beijing air quality data, then converts the best forecast into an actionable **health alert system** with AQI category predictions.
 
@@ -29,7 +29,7 @@ This project explicitly addresses what makes time series fundamentally different
 
 | Property          | Standard ML      | Time Series                         |
 | ----------------- | ---------------- | ----------------------------------- |
-| Row independence  | ✅ Assumed       | ❌ Violated — past predicts future  |
+| Row independence  | ✅ Assumed       | ❌ Violated - past predicts future  |
 | Row order matters | ❌ No            | ✅ Shuffle destroys information     |
 | Train/test split  | Random           | **Must be temporal**, no exceptions |
 | Seasonality       | Treated as noise | Must be explicitly modelled         |
@@ -56,7 +56,7 @@ _Values representative. Key finding: Hybrid consistently outperforms all single 
 
 ### 1. Full stationarity testing pipeline
 
-ADF test + KPSS test + visual inspection — the standard rigorous approach for determining SARIMA order parameters. Not just "I picked p=2, d=0, q=1", documented why.
+ADF test + KPSS test + visual inspection, the standard rigorous approach for determining SARIMA order parameters. Not just "I picked p=2, d=0, q=1", documented why.
 
 ### 2. Hybrid model architecture
 
